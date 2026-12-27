@@ -1,0 +1,13 @@
+{
+  "n_configs": 4950,
+  "share_sequential": 0.5139,
+  "share_chunked": 0.1283,
+  "share_fused": 0.3578,
+  "top_share": 0.5139,
+  "best_fixed": "fused",
+  "fixed_mean_slowdown": 1.0765,
+  "fixed_max_slowdown": 1.5583,
+  "peak_agree": 0.5752,
+  "peak_mean_slowdown": 1.0591,
+  "peak_max_slowdown": 2.4439
+}
